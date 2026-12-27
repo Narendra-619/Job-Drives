@@ -1,0 +1,114 @@
+{
+  "b10279b9a7606a80": {
+    "job_id": "b10279b9a7606a80",
+    "experience_level": "experienced",
+    "is_internship": false,
+    "experience_note": "Level II role indicates experienced",
+    "is_target_tech_role": true
+  },
+  "238555904ab89b99": {
+    "job_id": "238555904ab89b99",
+    "experience_level": "experienced",
+    "is_internship": false,
+    "experience_note": "Level II role indicates experienced",
+    "is_target_tech_role": true
+  },
+  "dd7190af1c82a617": {
+    "job_id": "dd7190af1c82a617",
+    "experience_level": "intern",
+    "is_internship": true,
+    "experience_note": "Internship for MBA students",
+    "is_target_tech_role": false
+  },
+  "7ee2a5163ad7447a": {
+    "job_id": "7ee2a5163ad7447a",
+    "experience_level": "intern",
+    "is_internship": true,
+    "experience_note": "Talent Acquisition Intern",
+    "is_target_tech_role": false
+  },
+  "12b43a5b71dad34b": {
+    "job_id": "12b43a5b71dad34b",
+    "experience_level": "intern",
+    "is_internship": true,
+    "experience_note": "Talent Acquisition Intern",
+    "is_target_tech_role": false
+  },
+  "a581f74200671a30": {
+    "job_id": "a581f74200671a30",
+    "experience_level": "intern",
+    "is_internship": true,
+    "experience_note": "Talent Acquisition Intern",
+    "is_target_tech_role": false
+  },
+  "9c8d679ed06deebb": {
+    "job_id": "9c8d679ed06deebb",
+    "experience_level": "intern",
+    "is_internship": true,
+    "experience_note": "Talent Acquisition Intern",
+    "is_target_tech_role": false
+  },
+  "20487a79bd438a20": {
+    "job_id": "20487a79bd438a20",
+    "experience_level": "intern",
+    "is_internship": true,
+    "experience_note": "Talent Acquisition Intern",
+    "is_target_tech_role": false
+  },
+  "fe501482bd1df24d": {
+    "job_id": "fe501482bd1df24d",
+    "experience_level": "intern",
+    "is_internship": true,
+    "experience_note": "Talent Acquisition Intern",
+    "is_target_tech_role": false
+  },
+  "aab168e4fb28b829": {
+    "job_id": "aab168e4fb28b829",
+    "experience_level": "intern",
+    "is_internship": true,
+    "experience_note": "Talent Acquisition Intern",
+    "is_target_tech_role": false
+  },
+  "28c86dcd6ca69dac": {
+    "job_id": "28c86dcd6ca69dac",
+    "experience_level": "intern",
+    "is_internship": true,
+    "experience_note": "Talent Acquisition Intern",
+    "is_target_tech_role": false
+  },
+  "ecb8236fe4f87151": {
+    "job_id": "ecb8236fe4f87151",
+    "experience_level": "intern",
+    "is_internship": true,
+    "experience_note": "Intern - People Partner",
+    "is_target_tech_role": false
+  },
+  "6a7eae2812e62240": {
+    "job_id": "6a7eae2812e62240",
+    "experience_level": "experienced",
+    "is_internship": false,
+    "experience_note": "Site Reliability Engineer II",
+    "is_target_tech_role": true
+  },
+  "b31ddee5ff18eccf": {
+    "job_id": "b31ddee5ff18eccf",
+    "experience_level": "experienced",
+    "is_internship": false,
+    "experience_note": "Site Reliability Engineer- II",
+    "is_target_tech_role": true
+  },
+  "711e71e8584919be": {
+    "job_id": "711e71e8584919be",
+    "experience_level": "experienced",
+    "is_internship": false,
+    "experience_note": "Site Reliability Engineer- II",
+    "is_target_tech_role": true
+  },
+  "2b847dc1e2bde04a": {
+    "job_id": "2b847dc1e2bde04a",
+    "experience_level": "unclear",
+    "is_internship": false,
+    "experience_note": "Not stated",
+    "is_target_tech_role": true
+  }
+}

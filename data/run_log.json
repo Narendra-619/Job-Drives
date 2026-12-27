@@ -1,0 +1,101 @@
+[
+  {
+    "ran_at": "2026-12-27T09:58:06+00:00",
+    "mode": "drives",
+    "companies": [
+      "TCS",
+      "Infosys",
+      "Wipro",
+      "Cognizant",
+      "Accenture"
+    ],
+    "raw_news": 41,
+    "filtered_news": 33,
+    "llm_calls_used": 15,
+    "new_drives": 0,
+    "changed_drives": 0,
+    "new_jobs": 0,
+    "errors": [
+      "Official page https://www.tcs.com/careers/india/entry-level returned HTTP 403",
+      "Failed official page https://nextstep.tcs.com/campus/: HTTPSConnectionPool(host='nextstep.tcs.com', port=443): Max retries exceeded with url: /campus/ (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x00000239C57E9590>: Failed to resolve 'nextstep.tcs.com' ([Errno 11001] getaddrinfo failed)\"))",
+      "Official page https://www.infosys.com/careers/graduates.html returned HTTP 403",
+      "Official page https://careers.cognizant.com/india-en/students-and-new-graduates/ returned HTTP 404",
+      "Official page https://www.accenture.com/in-en/careers/local/campus-hiring returned HTTP 404"
+    ]
+  },
+  {
+    "ran_at": "2026-12-27T09:59:14+00:00",
+    "mode": "drives",
+    "companies": [
+      "TCS",
+      "Infosys",
+      "Wipro",
+      "Cognizant",
+      "Accenture"
+    ],
+    "raw_news": 41,
+    "filtered_news": 33,
+    "llm_calls_used": 15,
+    "new_drives": 5,
+    "changed_drives": 0,
+    "new_jobs": 0,
+    "errors": [
+      "Official page https://www.tcs.com/careers/india/entry-level returned HTTP 403",
+      "Official page https://www.infosys.com/careers/graduates.html returned HTTP 403"
+    ]
+  },
+  {
+    "ran_at": "2026-12-27T10:00:06+00:00",
+    "mode": "jobs",
+    "companies": [
+      "TCS",
+      "Infosys",
+      "Wipro",
+      "Cognizant",
+      "Accenture"
+    ],
+    "raw_news": 0,
+    "filtered_news": 0,
+    "llm_calls_used": 0,
+    "new_drives": 0,
+    "changed_drives": 0,
+    "new_jobs": 8,
+    "errors": []
+  },
+  {
+    "ran_at": "2026-12-27T10:00:51+00:00",
+    "mode": "jobs",
+    "companies": [
+      "TCS",
+      "Infosys",
+      "Wipro",
+      "Cognizant",
+      "Accenture"
+    ],
+    "raw_news": 0,
+    "filtered_news": 0,
+    "llm_calls_used": 0,
+    "new_drives": 0,
+    "changed_drives": 0,
+    "new_jobs": 1,
+    "errors": []
+  },
+  {
+    "ran_at": "2026-12-27T10:32:59+00:00",
+    "mode": "jobs",
+    "companies": [
+      "TCS",
+      "Infosys",
+      "Wipro",
+      "Cognizant",
+      "Accenture"
+    ],
+    "raw_news": 0,
+    "filtered_news": 0,
+    "llm_calls_used": 2,
+    "new_drives": 0,
+    "changed_drives": 0,
+    "new_jobs": 0,
+    "errors": []
+  }
+]

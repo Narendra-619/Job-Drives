@@ -1,0 +1,162 @@
+[
+  {
+    "company": "CRED",
+    "category": "Banking and fintech",
+    "priority": "High",
+    "ats_platform": "lever",
+    "ats_slug": "cred",
+    "careers_url": "https://jobs.lever.co/cred",
+    "api_url": "https://api.lever.co/v0/postings/cred?mode=json",
+    "live_job_count": 15
+  },
+  {
+    "company": "Druva",
+    "category": "Product",
+    "priority": "High",
+    "ats_platform": "greenhouse",
+    "ats_slug": "druva",
+    "careers_url": "https://boards.greenhouse.io/druva",
+    "api_url": "https://boards-api.greenhouse.io/v1/boards/druva/jobs",
+    "live_job_count": 17
+  },
+  {
+    "company": "Freshworks",
+    "category": "Product",
+    "priority": "High",
+    "ats_platform": "smartrecruiters",
+    "ats_slug": "Freshworks",
+    "careers_url": "https://jobs.smartrecruiters.com/Freshworks",
+    "api_url": "https://api.smartrecruiters.com/v1/companies/Freshworks/postings?limit=10",
+    "live_job_count": 116
+  },
+  {
+    "company": "Groww",
+    "category": "Banking and fintech",
+    "priority": "High",
+    "ats_platform": "greenhouse",
+    "ats_slug": "groww",
+    "careers_url": "https://boards.greenhouse.io/groww",
+    "api_url": "https://boards-api.greenhouse.io/v1/boards/groww/jobs",
+    "live_job_count": 8
+  },
+  {
+    "company": "HackerRank",
+    "category": "Product",
+    "priority": "High",
+    "ats_platform": "greenhouse",
+    "ats_slug": "hackerrank",
+    "careers_url": "https://boards.greenhouse.io/hackerrank",
+    "api_url": "https://boards-api.greenhouse.io/v1/boards/hackerrank/jobs",
+    "live_job_count": 30
+  },
+  {
+    "company": "InMobi",
+    "category": "Consumer internet",
+    "priority": "High",
+    "ats_platform": "greenhouse",
+    "ats_slug": "inmobi",
+    "careers_url": "https://boards.greenhouse.io/inmobi",
+    "api_url": "https://boards-api.greenhouse.io/v1/boards/inmobi/jobs",
+    "live_job_count": 55
+  },
+  {
+    "company": "Meesho",
+    "category": "Consumer internet",
+    "priority": "High",
+    "ats_platform": "lever",
+    "ats_slug": "meesho",
+    "careers_url": "https://jobs.lever.co/meesho",
+    "api_url": "https://api.lever.co/v0/postings/meesho?mode=json",
+    "live_job_count": 63
+  },
+  {
+    "company": "Nagarro",
+    "category": "IT services",
+    "priority": "High",
+    "ats_platform": "smartrecruiters",
+    "ats_slug": "Nagarro1",
+    "careers_url": "https://jobs.smartrecruiters.com/Nagarro1",
+    "api_url": "https://api.smartrecruiters.com/v1/companies/Nagarro1/postings?limit=10",
+    "live_job_count": 616
+  },
+  {
+    "company": "Paytm",
+    "category": "Banking and fintech",
+    "priority": "High",
+    "ats_platform": "lever",
+    "ats_slug": "paytm",
+    "careers_url": "https://jobs.lever.co/paytm",
+    "api_url": "https://api.lever.co/v0/postings/paytm?mode=json",
+    "live_job_count": 188
+  },
+  {
+    "company": "Razorpay",
+    "category": "Banking and fintech",
+    "priority": "High",
+    "ats_platform": "greenhouse",
+    "ats_slug": "razorpaysoftwareprivatelimited",
+    "careers_url": "https://boards.greenhouse.io/razorpaysoftwareprivatelimited",
+    "api_url": "https://boards-api.greenhouse.io/v1/boards/razorpaysoftwareprivatelimited/jobs",
+    "live_job_count": 19
+  },
+  {
+    "company": "Zeta",
+    "category": "Product",
+    "priority": "High",
+    "ats_platform": "lever",
+    "ats_slug": "zeta",
+    "careers_url": "https://jobs.lever.co/zeta",
+    "api_url": "https://api.lever.co/v0/postings/zeta?mode=json",
+    "live_job_count": 31
+  },
+  {
+    "company": "Zscaler",
+    "category": "Product",
+    "priority": "High",
+    "ats_platform": "greenhouse",
+    "ats_slug": "zscaler",
+    "careers_url": "https://boards.greenhouse.io/zscaler",
+    "api_url": "https://boards-api.greenhouse.io/v1/boards/zscaler/jobs",
+    "live_job_count": 320
+  },
+  {
+    "company": "Iris Software",
+    "category": "IT services",
+    "priority": "Medium",
+    "ats_platform": "smartrecruiters",
+    "ats_slug": "irissoftware",
+    "careers_url": "https://jobs.smartrecruiters.com/irissoftware",
+    "api_url": "https://api.smartrecruiters.com/v1/companies/irissoftware/postings?limit=10",
+    "live_job_count": 7
+  },
+  {
+    "company": "ServiceNow",
+    "category": "Product",
+    "priority": "Medium",
+    "ats_platform": "smartrecruiters",
+    "ats_slug": "servicenow",
+    "careers_url": "https://jobs.smartrecruiters.com/servicenow",
+    "api_url": "https://api.smartrecruiters.com/v1/companies/servicenow/postings?limit=10",
+    "live_job_count": 1
+  },
+  {
+    "company": "Synechron",
+    "category": "IT services",
+    "priority": "Medium",
+    "ats_platform": "smartrecruiters",
+    "ats_slug": "synechron",
+    "careers_url": "https://jobs.smartrecruiters.com/synechron",
+    "api_url": "https://api.smartrecruiters.com/v1/companies/synechron/postings?limit=10",
+    "live_job_count": 3
+  },
+  {
+    "company": "ValueLabs",
+    "category": "IT services",
+    "priority": "Medium",
+    "ats_platform": "smartrecruiters",
+    "ats_slug": "valuelabs",
+    "careers_url": "https://jobs.smartrecruiters.com/valuelabs",
+    "api_url": "https://api.smartrecruiters.com/v1/companies/valuelabs/postings?limit=10",
+    "live_job_count": 1
+  }
+]

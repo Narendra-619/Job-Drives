@@ -1,0 +1,148 @@
+[
+  {
+    "id": "33b07be9c0a2b555",
+    "company": "Wipro",
+    "drive_name": "Wipro Early Careers",
+    "event_type": "general_update",
+    "label": "Official",
+    "dates": [],
+    "eligible_batch": null,
+    "eligibility": null,
+    "apply_link": "https://careers.wipro.com/early-careers",
+    "sources": [
+      {
+        "title": "Wipro Careers | Reinvent Your World",
+        "url": "https://careers.wipro.com/early-careers",
+        "source_name": "Wipro Careers India",
+        "source_type": "official",
+        "fetched_at": "2026-12-27T09:58:43+00:00"
+      }
+    ],
+    "summary": "Wipro provides an early careers portal for candidates to explore job opportunities and build a rewarding career.",
+    "asks_for_payment": false,
+    "payment_note": null,
+    "status": "open",
+    "first_seen_at": "2026-12-27T09:59:14+00:00",
+    "last_checked_at": "2026-12-27T09:59:14+00:00",
+    "last_changed_at": null,
+    "change_history": []
+  },
+  {
+    "id": "548e5c82c2e08fe9",
+    "company": "TCS",
+    "drive_name": "TCS Fresher Hiring 2027",
+    "event_type": "announcement",
+    "label": "Expected",
+    "dates": [],
+    "eligible_batch": "2027",
+    "eligibility": null,
+    "apply_link": null,
+    "sources": [
+      {
+        "title": "TCS hiring 2027: Fresher intake dips by 15,000 as CEO signals demand-led hiring strategy - Firstpost",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWHpqM00wT3FzNWY5Smc2SEpKNGJOcTBoZGhmb0M0X3BPNkJBTW92cHRqd09qMUI5VkV5aER2QW5LQ0RHVC1hS1o5OTJXSnlibDlwQnAwQm00NFJsVU9nX2VXMEp2RHQtQ1k5SnU3ZVluOWdUbXA0T1FrSmE2VjdwV1JiVUM1M3pPZVo5UFN4VmVPNEJ4ck1Ocl9TSEkzb2I5RGxCQ1NXdWhQdWJEVzNQb1J5eFJyVURUdDBBSnF6cW9ybFcyZWhfbEZtNNIB0AFBVV95cUxOdFVKaHpCY2s4UWw1VnNvQllYbUhzZ29mME1Na3FpSVhfYjZfX25OcHdhVDZkWkJSVkIyMW9KSklPQUhiei1WZ2xlZEpuQlJ0R0FIczFoLU9tbU43aTgwNU9sLUI1TlFoYk9lWU5RNUZIZWoxRC0xaVRza1c0VTdEbnA5S1ltSWNqUGw1SmtCZ3NHRmtMQjRIVXY2QThHRmk2WHhLVldhcjBISU5seHhZRnlVUi01ZXp1U1VBUHdheG9uZGtZTlJsS3Ryci1peEdn?oc=5",
+        "source_name": "Firstpost",
+        "source_type": "google_news_rss",
+        "fetched_at": "2026-12-27T09:58:44+00:00"
+      }
+    ],
+    "summary": "TCS CEO signals a demand-led hiring strategy for 2027, resulting in a fresher intake dip of 15,000.",
+    "asks_for_payment": false,
+    "payment_note": null,
+    "status": "open",
+    "first_seen_at": "2026-12-27T09:59:14+00:00",
+    "last_checked_at": "2026-12-27T09:59:14+00:00",
+    "last_changed_at": null,
+    "change_history": []
+  },
+  {
+    "id": "ad4c912e2c1f1975",
+    "company": "TCS",
+    "drive_name": "Fresher Hiring FY27",
+    "event_type": "general_update",
+    "label": "Expected",
+    "dates": [
+      {
+        "label": "q2_fy27",
+        "exact_date": null,
+        "raw_text": "Q2 FY27"
+      }
+    ],
+    "eligible_batch": "2027",
+    "eligibility": null,
+    "apply_link": null,
+    "sources": [
+      {
+        "title": "TCS onboards 10,000 freshers in Q2 FY27; plans to hire on demand - Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOGE5N1hlUGNxOXdJd0xjRTlJX3RtcGFHN3lEZERvZkhyUHpVcTZrSVFMT0k3ekxDSjBISFE0VGgxQ0p2Rm5FUDlPN1o2Y3Qza2pTbk5hQ3piY0plVzRWeXczaFp6QVNsYXVESnFoVFlNa3FmV2JYOWVlSVBuX3A5bG4xUWhMQjBETmx5alNHQVBBNnJQQ0tja1kzeVZBZnhrUVlmRWtRRHVBdUdkWW52T1lDY0xKMUpCa01ka19ONFg0T096MjVGOXZ2S2XSAdIBQVVfeXFMT0c2b0pSNG5wMVdPaE16Um5RNFNMMVpyUF9GMVdFNk5vRHNldG16VURKQ25kcFh5OElQUWQxVXdGZmt3dXJZdzltclBkbFNDTHg5Zi1yTUhEeGk5SzJCU0RIeWV3cGhHMnVvTHZ1Vi1UOExzOHFtaWowaHpPaU5mR1J5aHRxOEJ6Y3BDN0hnMjcyNFA1QWUwXy1pWmFjeWxFc2J6MU9QRnFfZ1ZHbFhZUjU4QVh5MFBNVmFMVjF1bEVKYnc2VjdvdHlRSG1NdGJJTDJR?oc=5",
+        "source_name": "Business Standard",
+        "source_type": "google_news_rss",
+        "fetched_at": "2026-12-27T09:58:44+00:00"
+      }
+    ],
+    "summary": "TCS successfully onboarded 10,000 freshers in Q2 FY27 and plans to continue hiring on demand.",
+    "asks_for_payment": false,
+    "payment_note": null,
+    "status": "open",
+    "first_seen_at": "2026-12-27T09:59:14+00:00",
+    "last_checked_at": "2026-12-27T09:59:14+00:00",
+    "last_changed_at": null,
+    "change_history": []
+  },
+  {
+    "id": "4cebd7c3b930f73c",
+    "company": "TCS",
+    "drive_name": "TCS Fresher Hiring 2026: NQT July Cycle, Ignite Programme",
+    "event_type": "announcement",
+    "label": "Expected",
+    "dates": [],
+    "eligible_batch": "2026",
+    "eligibility": null,
+    "apply_link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQblY2MGhOVlBSSGhrX0ttS2g0U0hPSjIyNC1vVnFLUThrSHdDUnJnclhEWjVrNHVhWG1PdldmbkY5YzcxLXpEVm00c1A2NVJBTGJWbHFsYTNOQnVWb0dlSnl5Q0EtTWxlTmtZMEtuMUZtWGQ2TEl1SzJpaVp2X2VQUy1PV0J6ajdpM3RIM0FSS1kzdGViT3pLOXJsYmNyZGRhVzl5bTlzelRSY0huaTFFRUZ1dnBLb19JaElpNFFwUUsyOFVnYVVFeXYtZXBSenN5cHNINmdULUZrR2JGR185eU1yUnpIUdIB6wFBVV95cUxOV0g5SFdLR2xFNVlIUEZKUld5TkljQ2QwZXRhY3NOOGpqMFBSeWgzVWNNUl8zMnVjdnd1a1VwekxyWXBfbzVyVExMR0xaZjdNb3FDVzMweDJLZ3Qya2Z4bFB6cU8zYjRkRWR5MzdaRlZvT1BDbDFHV1RyZEJGZVBSU21CNnQ1SElfd2ljMV9ISzZScUJzRk1FeDZtbFlaeENHRElsUi1qbzUzUHd1QnFjbXlxVlJqM2FpZjJzcy1MWjdUcjRJQ1AyQWY3QXY4dmVoSXdfVGJXTk52LUVrWFhVaEdVMmh3VDNhNFpr?oc=5",
+    "sources": [
+      {
+        "title": "TCS Fresher Hiring 2026: NQT July Cycle, Ignite Programme And Application Details - News18",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQblY2MGhOVlBSSGhrX0ttS2g0U0hPSjIyNC1vVnFLUThrSHdDUnJnclhEWjVrNHVhWG1PdldmbkY5YzcxLXpEVm00c1A2NVJBTGJWbHFsYTNOQnVWb0dlSnl5Q0EtTWxlTmtZMEtuMUZtWGQ2TEl1SzJpaVp2X2VQUy1PV0J6ajdpM3RIM0FSS1kzdGViT3pLOXJsYmNyZGRhVzl5bTlzelRSY0huaTFFRUZ1dnBLb19JaElpNFFwUUsyOFVnYVVFeXYtZXBSenN5cHNINmdULUZrR2JGR185eU1yUnpIUdIB6wFBVV95cUxOV0g5SFdLR2xFNVlIUEZKUld5TkljQ2QwZXRhY3NOOGpqMFBSeWgzVWNNUl8zMnVjdnd1a1VwekxyWXBfbzVyVExMR0xaZjdNb3FDVzMweDJLZ3Qya2Z4bFB6cU8zYjRkRWR5MzdaRlZvT1BDbDFHV1RyZEJGZVBSU21CNnQ1SElfd2ljMV9ISzZScUJzRk1FeDZtbFlaeENHRElsUi1qbzUzUHd1QnFjbXlxVlJqM2FpZjJzcy1MWjdUcjRJQ1AyQWY3QXY4dmVoSXdfVGJXTk52LUVrWFhVaEdVMmh3VDNhNFpr?oc=5",
+        "source_name": "News18",
+        "source_type": "google_news_rss",
+        "fetched_at": "2026-12-27T09:58:44+00:00"
+      }
+    ],
+    "summary": "News18 reports on TCS fresher hiring for 2026 covering the NQT July Cycle and Ignite Programme.",
+    "asks_for_payment": false,
+    "payment_note": null,
+    "status": "open",
+    "first_seen_at": "2026-12-27T09:59:14+00:00",
+    "last_checked_at": "2026-12-27T09:59:14+00:00",
+    "last_changed_at": null,
+    "change_history": []
+  },
+  {
+    "id": "16158baece19c598",
+    "company": "Infosys",
+    "drive_name": "Infosys Graduate Hiring 2026",
+    "event_type": "announcement",
+    "label": "Expected",
+    "dates": [],
+    "eligible_batch": "2026",
+    "eligibility": "Graduates",
+    "apply_link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUnA0Rm83R19EUzJnbEh0YnRVeEFhd3BuOXI3T1lpSDV3ZERsNlRwd2t5cW9fekNOcGZrYUwzX2ZfZzUzRGQ5MGYzdUxqRHlwUFNpZE1tamJmdlAteGtsajN5LV9ES1A2Sm0yRUpHNmF6R0tLbk9rZ0ZUQU81aTNmMndkMWFaT0xPU1hLOUJqTzBVTFZ1Uk56dkNINEw2UkxMRy0ydWlsbVc5RGZsc2xTVXphRktnaXprTTRVQkR1a0g1MGJIempkSHhQNG11NWxlZ25NajNQaE1OY0JtclVxb3E4TTFadmY1VTlQRmNJLTMxWU5PU2hWMU1oOU1Sb03SAYQCQVVfeXFMT01zSTRvX0dQd2J2cThTRllURGwtVjFJYkVSTGlBVXhNMDBTRWRIdl9tbFZBMWJRN0owUExJLWxtc3ZzZXVCalBONkFFZTZQSERsaFRFbjZZLW1vUDNMcmgwX2dvVjliTnlScFRqbkh3VWZuTjc4T1BsMG5YS09yWkNmNjJ5MnRBRjAzLTRYVWlfX0dIWmtXcnFYZUtKODZuQkZRWXNWN1VtdFZibGpqdmRialdfc0dxRTllSU9VNUhYdDlmTWItdms3UXcwTzNBdzVxRS1Sclg3ejJjaTJja09QRGthLUo2aUEzaXBDUVBaN0FqSGt0dzJmMVFCaVQxT3hxWDI?oc=5",
+    "sources": [
+      {
+        "title": "Infosys Hiring 2026: Why IT giant is recruiting 20,000 graduates despite 80,000 employees using AI coding tools - Education Times",
+        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUnA0Rm83R19EUzJnbEh0YnRVeEFhd3BuOXI3T1lpSDV3ZERsNlRwd2t5cW9fekNOcGZrYUwzX2ZfZzUzRGQ5MGYzdUxqRHlwUFNpZE1tamJmdlAteGtsajN5LV9ES1A2Sm0yRUpHNmF6R0tLbk9rZ0ZUQU81aTNmMndkMWFaT0xPU1hLOUJqTzBVTFZ1Uk56dkNINEw2UkxMRy0ydWlsbVc5RGZsc2xTVXphRktnaXprTTRVQkR1a0g1MGJIempkSHhQNG11NWxlZ25NajNQaE1OY0JtclVxb3E4TTFadmY1VTlQRmNJLTMxWU5PU2hWMU1oOU1Sb03SAYQCQVVfeXFMT01zSTRvX0dQd2J2cThTRllURGwtVjFJYkVSTGlBVXhNMDBTRWRIdl9tbFZBMWJRN0owUExJLWxtc3ZzZXVCalBONkFFZTZQSERsaFRFbjZZLW1vUDNMcmgwX2dvVjliTnlScFRqbkh3VWZuTjc4T1BsMG5YS09yWkNmNjJ5MnRBRjAzLTRYVWlfX0dIWmtXcnFYZUtKODZuQkZRWXNWN1VtdFZibGpqdmRialdfc0dxRTllSU9VNUhYdDlmTWItdms3UXcwTzNBdzVxRS1Sclg3ejJjaTJja09QRGthLUo2aUEzaXBDUVBaN0FqSGt0dzJmMVFCaVQxT3hxWDI?oc=5",
+        "source_name": "Education Times",
+        "source_type": "google_news_rss",
+        "fetched_at": "2026-12-27T09:58:44+00:00"
+      }
+    ],
+    "summary": "Infosys is recruiting 20,000 graduates despite employees using AI coding tools.",
+    "asks_for_payment": false,
+    "payment_note": null,
+    "status": "open",
+    "first_seen_at": "2026-12-27T09:59:14+00:00",
+    "last_checked_at": "2026-12-27T09:59:14+00:00",
+    "last_changed_at": null,
+    "change_history": []
+  }
+]

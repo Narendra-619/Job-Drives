@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fresher Job & Drive Tracker — India 2027</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --surface: #131a26;
+      --surface-2: #1a2333;
+      --border: #263248;
+      --text: #e6edf7;
+      --muted: #93a4bd;
+      --accent: #58a6ff;
+      --official: #2ea043;
+      --reported: #d29922;
+      --expected: #8b949e;
+      --danger: #f85149;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .container { max-width: 1120px; margin: 0 auto; padding: 24px 16px 64px; }
+    header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 12px; margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid var(--border);
+    }
+    h1 { margin: 0; font-size: 1.5rem; }
+    .subtitle { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
+    .stats { display: flex; gap: 10px; flex-wrap: wrap; }
+    .stat {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 8px;
+      padding: 8px 14px; font-size: 0.85rem;
+    }
+    .stat strong { color: var(--accent); margin-right: 4px; }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+    .tab {
+      background: var(--surface); color: var(--muted); border: 1px solid var(--border);
+      padding: 8px 16px; border-radius: 8px; cursor: pointer; font-weight: 500;
+    }
+    .tab.active { background: var(--accent); color: #08101c; border-color: var(--accent); }
+    .filters {
+      display: flex; gap: 10px; flex-wrap: wrap; align-items: center;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+      padding: 12px; margin-bottom: 18px;
+    }
+    .filters input[type="text"], .filters select {
+      background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+      border-radius: 6px; padding: 7px 10px; font-size: 0.9rem;
+    }
+    .filters input[type="text"] { flex: 1; min-width: 180px; }
+    .filters label { display: flex; align-items: center; gap: 6px; font-size: 0.85rem; color: var(--muted); cursor: pointer; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+      padding: 14px 16px; display: flex; flex-direction: column; gap: 8px;
+    }
+    .card.applied { opacity: 0.58; border-color: var(--official); }
+    .card.flagged { border-color: var(--danger); }
+    .card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .company { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--accent); font-weight: 600; }
+    .title { font-weight: 600; font-size: 1rem; margin: 2px 0; }
+    .meta { font-size: 0.84rem; color: var(--muted); }
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; }
+    .badge {
+      font-size: 0.72rem; padding: 2px 8px; border-radius: 999px; font-weight: 600;
+      border: 1px solid transparent;
+    }
+    .badge.Official { background: rgba(46,160,67,0.18); color: #56d364; border-color: rgba(46,160,67,0.4); }
+    .badge.Reported { background: rgba(210,153,34,0.18); color: #e3b341; border-color: rgba(210,153,34,0.4); }
+    .badge.Expected { background: rgba(139,148,158,0.18); color: #b1bac4; border-color: rgba(139,148,158,0.4); }
+    .badge.danger { background: rgba(248,81,73,0.18); color: #ff7b72; border-color: rgba(248,81,73,0.4); }
+    .badge.platform { background: var(--surface-2); color: var(--muted); border-color: var(--border); }
+    .badge.fresher { background: rgba(46,160,67,0.18); color: #56d364; border-color: rgba(46,160,67,0.4); }
+    .badge.intern { background: rgba(88,166,255,0.18); color: #79c0ff; border-color: rgba(88,166,255,0.4); }
+    .badge.unclear { background: rgba(210,153,34,0.18); color: #e3b341; border-color: rgba(210,153,34,0.4); }
+    .dates-list { margin: 4px 0 0; padding-left: 16px; font-size: 0.84rem; }
+    .card-foot {
+      margin-top: auto; padding-top: 8px; border-top: 1px solid var(--border);
+      display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 0.84rem;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .applied-toggle { display: flex; align-items: center; gap: 6px; cursor: pointer; color: var(--muted); }
+    .timeline { display: flex; flex-direction: column; gap: 10px; }
+    .tl-item {
+      display: flex; gap: 14px; align-items: flex-start;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px;
+    }
+    .tl-date {
+      min-width: 110px; font-weight: 700; color: var(--accent);
+      background: var(--surface-2); border-radius: 6px; padding: 6px 10px; text-align: center;
+      font-size: 0.88rem;
+    }
+    .empty { color: var(--muted); text-align: center; padding: 40px 16px; background: var(--surface); border-radius: 10px; border: 1px dashed var(--border); }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Fresher Job &amp; Drive Tracker</h1>
+        <div class="subtitle" id="lastUpdated">Loading data...</div>
+      </div>
+      <div class="stats" id="statsBar"></div>
+    </header>
+
+    <div class="tabs">
+      <button class="tab active" data-tab="drives">Drives</button>
+      <button class="tab" data-tab="jobs">Jobs</button>
+      <button class="tab" data-tab="timeline">Upcoming Timeline</button>
+      <button class="tab" data-tab="news">News</button>
+      <button class="tab" data-tab="unconfirmed">Unconfirmed Companies</button>
+    </div>
+
+    <div class="filters">
+      <input type="text" id="searchInput" placeholder="Search company, role, drive, location..." />
+      <select id="companyFilter"><option value="">All companies</option></select>
+      <select id="labelFilter">
+        <option value="">All labels</option>
+        <option value="Official">Official</option>
+        <option value="Reported">Reported</option>
+        <option value="Expected">Expected</option>
+      </select>
+      <select id="expFilter">
+        <option value="">All experience</option>
+        <option value="fresher">Fresher</option>
+        <option value="intern">Intern</option>
+        <option value="unclear">Unclear</option>
+      </select>
+      <label><input type="checkbox" id="hideApplied" /> Hide applied</label>
+      <label><input type="checkbox" id="hideFlagged" /> Hide payment-flagged</label>
+    </div>
+
+    <section id="tab-drives" class="grid"></section>
+    <section id="tab-jobs" class="grid hidden"></section>
+    <section id="tab-timeline" class="timeline hidden"></section>
+    <section id="tab-news" class="grid hidden"></section>
+    <section id="tab-unconfirmed" class="grid hidden"></section>
+  </div>
+
+  <script>
+    const APPLIED_KEY = "fresher_tracker_applied_v1";
+    const appliedSet = new Set(JSON.parse(localStorage.getItem(APPLIED_KEY) || "[]"));
+
+    let state = { drives: [], jobs: [], news: [], runLog: [], unconfirmed: [] };
+    let activeTab = "drives";
+
+    function saveApplied() {
+      localStorage.setItem(APPLIED_KEY, JSON.stringify(Array.from(appliedSet)));
+    }
+
+    function esc(str) {
+      return String(str ?? "").replace(/[&<>"']/g, s => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[s]));
+    }
+
+    async function loadJson(path, fallback) {
+      try {
+        const res = await fetch(path, { cache: "no-store" });
+        if (!res.ok) return fallback;
+        return await res.json();
+      } catch {
+        return fallback;
+      }
+    }
+
+    function populateCompanyFilter() {
+      const companies = new Set();
+      state.drives.forEach(d => d.company && companies.add(d.company));
+      state.jobs.forEach(j => j.company && companies.add(j.company));
+      state.news.forEach(n => n.company_hint && companies.add(n.company_hint));
+      const sel = document.getElementById("companyFilter");
+      const cur = sel.value;
+      sel.innerHTML = `<option value="">All companies</option>` +
+        Array.from(companies).sort().map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join("");
+      sel.value = cur;
+    }
+
+    function renderStats() {
+      const activeJobs = state.jobs.filter(j => j.is_active !== false).length;
+      const officialCount = state.drives.filter(d => d.label === "Official").length;
+      document.getElementById("statsBar").innerHTML = `
+        <div class="stat"><strong>${state.drives.length}</strong>Drives (${officialCount} Official)</div>
+        <div class="stat"><strong>${activeJobs}</strong>Jobs</div>
+        <div class="stat"><strong>${state.news.length}</strong>News</div>
+        <div class="stat"><strong>${appliedSet.size}</strong>Applied</div>
+      `;
+      const last = state.runLog[state.runLog.length - 1];
+      document.getElementById("lastUpdated").textContent = last
+        ? `Last run: ${new Date(last.ran_at).toLocaleString()} • Model calls: ${last.llm_calls_used || 0}`
+        : "Static snapshot (run the agent to populate data/*.json)";
+    }
+
+    function matchesFilters(text, company, label, id, flagged) {
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      const comp = document.getElementById("companyFilter").value;
+      const lbl = document.getElementById("labelFilter").value;
+      const hideApplied = document.getElementById("hideApplied").checked;
+      const hideFlagged = document.getElementById("hideFlagged").checked;
+      if (q && !text.toLowerCase().includes(q)) return false;
+      if (comp && company !== comp) return false;
+      if (lbl && label && label !== lbl) return false;
+      if (lbl && !label) return false;
+      if (hideApplied && appliedSet.has(id)) return false;
+      if (hideFlagged && flagged) return false;
+      return true;
+    }
+
+    function renderDrives() {
+      const el = document.getElementById("tab-drives");
+      const items = state.drives.filter(d => matchesFilters(
+        `${d.company} ${d.drive_name} ${d.summary} ${d.eligibility || ""}`,
+        d.company, d.label, `drive:${d.id}`, d.asks_for_payment
+      ));
+      if (!items.length) {
+        el.innerHTML = `<div class="empty">No matching drives yet.</div>`;
+        return;
+      }
+      el.innerHTML = items.map(d => {
+        const key = `drive:${d.id}`;
+        const isApp = appliedSet.has(key);
+        const datesHtml = (d.dates || []).length
+          ? `<ul class="dates-list">${d.dates.map(dt =>
+              `<li><strong>${esc(dt.label)}:</strong> ${dt.exact_date ? esc(dt.exact_date) : `<em>${esc(dt.raw_text || "TBA")}</em>`}</li>`
+            ).join("")}</ul>`
+          : `<div class="meta">Dates: Not announced</div>`;
+        const link = d.apply_link || ((d.sources || [])[0] || {}).url || "#";
+        return `
+          <article class="card ${isApp ? "applied" : ""} ${d.asks_for_payment ? "flagged" : ""}">
+            <div class="card-head">
+              <div>
+                <div class="company">${esc(d.company)}</div>
+                <div class="title">${esc(d.drive_name)}</div>
+              </div>
+              <div class="badges">
+                <span class="badge ${esc(d.label)}">${esc(d.label)}</span>
+                ${d.asks_for_payment ? `<span class="badge danger">Payment Mentioned</span>` : ""}
+              </div>
+            </div>
+            <div class="meta">Event: ${esc(d.event_type)} • Batch: ${esc(d.eligible_batch || "Not stated")}</div>
+            <div>${esc(d.summary)}</div>
+            ${datesHtml}
+            ${d.asks_for_payment && d.payment_note ? `<div class="meta" style="color:#ff7b72">Fee note: ${esc(d.payment_note)}</div>` : ""}
+            <div class="meta">Sources: ${(d.sources || []).length}</div>
+            <div class="card-foot">
+              <a href="${esc(link)}" target="_blank" rel="noopener">Open source / apply &rarr;</a>
+              <label class="applied-toggle">
+                <input type="checkbox" data-apply="${esc(key)}" ${isApp ? "checked" : ""} /> Applied
+              </label>
+            </div>
+          </article>`;
+      }).join("");
+    }
+
+    function renderJobs() {
+      const el = document.getElementById("tab-jobs");
+      const expF = document.getElementById("expFilter").value;
+      const items = state.jobs.filter(j => {
+        if (expF && (j.experience_level || "unclear") !== expF) return false;
+        return matchesFilters(
+          `${j.company} ${j.title} ${j.location} ${j.experience_note || ""} ${(j.matched_keywords || []).join(" ")}`,
+          j.company, "", `job:${j.id}`, false
+        );
+      });
+      if (!items.length) {
+        el.innerHTML = `<div class="empty">No matching jobs yet. Run verify_companies.py and the job monitor.</div>`;
+        return;
+      }
+      el.innerHTML = items.map(j => {
+        const key = `job:${j.id}`;
+        const isApp = appliedSet.has(key);
+        const expLvl = j.experience_level || "unclear";
+        const expTitle = expLvl.charAt(0).toUpperCase() + expLvl.slice(1);
+        return `
+          <article class="card ${isApp ? "applied" : ""}">
+            <div class="card-head">
+              <div>
+                <div class="company">${esc(j.company)}</div>
+                <div class="title">${esc(j.title)}</div>
+              </div>
+              <div class="badges">
+                <span class="badge ${esc(expLvl)}">${esc(j.is_internship ? "Intern" : expTitle)}</span>
+                <span class="badge platform">${esc(j.ats_platform)}</span>
+              </div>
+            </div>
+            <div class="meta">${esc(j.location || "Location not specified")}</div>
+            <div class="meta">Experience: ${esc(j.experience_note || "Not stated")}</div>
+            <div class="badges">${(j.matched_keywords || []).map(k => `<span class="badge platform">${esc(k)}</span>`).join("")}</div>
+            <div class="card-foot">
+              <a href="${esc(j.url)}" target="_blank" rel="noopener">View / apply &rarr;</a>
+              <label class="applied-toggle">
+                <input type="checkbox" data-apply="${esc(key)}" ${isApp ? "checked" : ""} /> Applied
+              </label>
+            </div>
+          </article>`;
+      }).join("");
+    }
+
+    function renderTimeline() {
+      const el = document.getElementById("tab-timeline");
+      const events = [];
+      state.drives.forEach(d => {
+        (d.dates || []).forEach(dt => {
+          events.push({
+            date: dt.exact_date || "TBA",
+            raw: dt.raw_text || "TBA",
+            label: dt.label,
+            company: d.company,
+            drive: d.drive_name,
+            trust: d.label,
+            url: d.apply_link || ((d.sources || [])[0] || {}).url || "#",
+          });
+        });
+      });
+      events.sort((a, b) => {
+        if (a.date === "TBA" && b.date !== "TBA") return 1;
+        if (a.date !== "TBA" && b.date === "TBA") return -1;
+        return a.date.localeCompare(b.date);
+      });
+      if (!events.length) {
+        el.innerHTML = `<div class="empty">No dates extracted yet.</div>`;
+        return;
+      }
+      el.innerHTML = events.map(ev => `
+        <div class="tl-item">
+          <div class="tl-date">${esc(ev.date)}</div>
+          <div>
+            <div class="company">${esc(ev.company)} <span class="badge ${esc(ev.trust)}">${esc(ev.trust)}</span></div>
+            <div class="title">${esc(ev.drive)} — ${esc(ev.label)}</div>
+            <div class="meta">${ev.date === "TBA" ? `Original wording: "${esc(ev.raw)}"` : esc(ev.raw)}</div>
+            <a href="${esc(ev.url)}" target="_blank" rel="noopener">Source &rarr;</a>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function renderNews() {
+      const el = document.getElementById("tab-news");
+      const items = state.news.filter(n => matchesFilters(
+        `${n.company_hint} ${n.title} ${n.source_name} ${n.snippet || ""}`,
+        n.company_hint, "", `news:${n.id}`, n.asks_for_payment
+      ));
+      if (!items.length) {
+        el.innerHTML = `<div class="empty">No news items collected yet.</div>`;
+        return;
+      }
+      el.innerHTML = items.map(n => `
+        <article class="card ${n.asks_for_payment ? "flagged" : ""}">
+          <div class="card-head">
+            <div class="company">${esc(n.company_hint)} • ${esc(n.source_name)}</div>
+            ${n.asks_for_payment ? `<span class="badge danger">Payment Flag</span>` : `<span class="badge platform">${esc(n.source_type)}</span>`}
+          </div>
+          <div class="title">${esc(n.title)}</div>
+          <div class="meta">${esc(n.published_at || n.fetched_at || "")}</div>
+          <div class="card-foot">
+            <a href="${esc(n.url)}" target="_blank" rel="noopener">Read article &rarr;</a>
+            <span class="meta">${n.processed ? (n.relevant ? "Relevant" : "Filtered out") : "Pending LLM"}</span>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function renderUnconfirmed() {
+      const el = document.getElementById("tab-unconfirmed");
+      if (!state.unconfirmed.length) {
+        el.innerHTML = `<div class="empty">No unconfirmed companies logged yet.</div>`;
+        return;
+      }
+      el.innerHTML = state.unconfirmed.map(u => `
+        <article class="card">
+          <div class="company">${esc(u.category || "Company")}</div>
+          <div class="title">${esc(u.company)}</div>
+          <div class="meta">${esc(u.reason)}</div>
+        </article>
+      `).join("");
+    }
+
+    function renderAll() {
+      renderStats();
+      renderDrives();
+      renderJobs();
+      renderTimeline();
+      renderNews();
+      renderUnconfirmed();
+    }
+
+    document.querySelectorAll(".tab").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeTab = btn.dataset.tab;
+        ["drives", "jobs", "timeline", "news", "unconfirmed"].forEach(t => {
+          document.getElementById(`tab-${t}`).classList.toggle("hidden", t !== activeTab);
+        });
+      });
+    });
+
+    ["searchInput", "companyFilter", "labelFilter", "expFilter", "hideApplied", "hideFlagged"].forEach(id => {
+      document.getElementById(id).addEventListener("input", renderAll);
+      document.getElementById(id).addEventListener("change", renderAll);
+    });
+
+    document.body.addEventListener("change", e => {
+      const cb = e.target.closest("input[data-apply]");
+      if (!cb) return;
+      const key = cb.dataset.apply;
+      if (cb.checked) appliedSet.add(key); else appliedSet.delete(key);
+      saveApplied();
+      renderAll();
+    });
+
+    async function init() {
+      const [drives, jobs, news, runLog, unconfirmed] = await Promise.all([
+        loadJson("../data/drives.json", []),
+        loadJson("../data/jobs.json", []),
+        loadJson("../data/news.json", []),
+        loadJson("../data/run_log.json", []),
+        loadJson("../data/unconfirmed_companies.json", []),
+      ]);
+      state = { drives, jobs, news, runLog, unconfirmed };
+      populateCompanyFilter();
+      renderAll();
+    }
+    init();
+  </script>
+</body>
+</html>

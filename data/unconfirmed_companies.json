@@ -1,0 +1,836 @@
+[
+  {
+    "company": "Accenture",
+    "category": "IT services",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Adobe",
+    "category": "Product",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Amazon",
+    "category": "Product",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Atlassian",
+    "category": "Product",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "BrowserStack",
+    "category": "Product",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Capgemini",
+    "category": "IT services",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Chargebee",
+    "category": "Product",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "CleverTap",
+    "category": "Product",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Cognizant",
+    "category": "IT services",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Darwinbox",
+    "category": "Product",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Dream11",
+    "category": "Consumer internet",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Eternal (Zomato)",
+    "category": "Consumer internet",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Flipkart",
+    "category": "Consumer internet",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Goldman Sachs",
+    "category": "Banking and fintech",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Google",
+    "category": "Product",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "HCLTech",
+    "category": "IT services",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "IBM",
+    "category": "IT services",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Infosys",
+    "category": "IT services",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Intuit",
+    "category": "Product",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "JPMorgan Chase",
+    "category": "Banking and fintech",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Juspay",
+    "category": "Banking and fintech",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "LTM (LTIMindtree)",
+    "category": "IT services",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "MakeMyTrip",
+    "category": "Consumer internet",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Microsoft",
+    "category": "Product",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "MoEngage",
+    "category": "Product",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Morgan Stanley",
+    "category": "Banking and fintech",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Myntra",
+    "category": "Consumer internet",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Nutanix",
+    "category": "Product",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Nykaa",
+    "category": "Consumer internet",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Oracle",
+    "category": "Product",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Persistent Systems",
+    "category": "IT services",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "PhonePe",
+    "category": "Banking and fintech",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Postman",
+    "category": "Product",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Publicis Sapient",
+    "category": "IT services",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Salesforce",
+    "category": "Product",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "ShareChat",
+    "category": "Consumer internet",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Swiggy",
+    "category": "Consumer internet",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Tech Mahindra",
+    "category": "IT services",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Thoughtworks",
+    "category": "IT services",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Urban Company",
+    "category": "Consumer internet",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Walmart Global Tech",
+    "category": "Global tech centre",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Whatfix",
+    "category": "Product",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Wipro",
+    "category": "IT services",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Zepto",
+    "category": "Consumer internet",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Zerodha",
+    "category": "Banking and fintech",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Zoho",
+    "category": "Product",
+    "priority": "High",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Altimetrik",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "AMD",
+    "category": "Hardware and telecom",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Amdocs",
+    "category": "Product",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "American Express",
+    "category": "Banking and fintech",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Apexon",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Aspire Systems",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Atos",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Barclays",
+    "category": "Banking and fintech",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "BigBasket",
+    "category": "Consumer internet",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Birlasoft",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "BNY",
+    "category": "Banking and fintech",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "BookMyShow",
+    "category": "Consumer internet",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Bosch Global Software",
+    "category": "Engineering services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Broadcom",
+    "category": "Product",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Broadridge",
+    "category": "Banking and fintech",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "CGI",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Cisco",
+    "category": "Product",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Citi",
+    "category": "Banking and fintech",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Coforge",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Cybage",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Cyient",
+    "category": "Engineering services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Delhivery",
+    "category": "Consumer internet",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Dell",
+    "category": "Product",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Deloitte",
+    "category": "Consulting and analytics",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Deutsche Bank",
+    "category": "Banking and fintech",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "DXC Technology",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "EPAM",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Ericsson",
+    "category": "Hardware and telecom",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "EY",
+    "category": "Consulting and analytics",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Fidelity",
+    "category": "Banking and fintech",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "FIS",
+    "category": "Banking and fintech",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Fiserv",
+    "category": "Banking and fintech",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Fractal",
+    "category": "Consulting and analytics",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Genpact",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "GlobalLogic",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Happiest Minds",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Harman",
+    "category": "Engineering services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Hexaware",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Honeywell",
+    "category": "Hardware and telecom",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "HPE",
+    "category": "Product",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "HSBC",
+    "category": "Banking and fintech",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Icertis",
+    "category": "Product",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Indium",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Infogain",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Innovaccer",
+    "category": "Product",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Intel",
+    "category": "Hardware and telecom",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "ITC Infotech",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Jio Platforms",
+    "category": "Consumer internet",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Kellton",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Kissflow",
+    "category": "Product",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "KPIT",
+    "category": "Engineering services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "KPMG",
+    "category": "Consulting and analytics",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "L&T Technology Services",
+    "category": "Engineering services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Lenskart",
+    "category": "Consumer internet",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Lowe's",
+    "category": "Global tech centre",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Mastercard",
+    "category": "Banking and fintech",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Mercedes-Benz R&D",
+    "category": "Global tech centre",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Mphasis",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Mu Sigma",
+    "category": "Consulting and analytics",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "NatWest Group",
+    "category": "Banking and fintech",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Newgen",
+    "category": "Product",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Nokia",
+    "category": "Hardware and telecom",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "NTT DATA",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Nvidia",
+    "category": "Hardware and telecom",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Ola",
+    "category": "Consumer internet",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "PayPal",
+    "category": "Banking and fintech",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Philips",
+    "category": "Hardware and telecom",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Pine Labs",
+    "category": "Banking and fintech",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "PwC",
+    "category": "Consulting and analytics",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Qualcomm",
+    "category": "Hardware and telecom",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Quest Global",
+    "category": "Engineering services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "R Systems",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Ramco Systems",
+    "category": "Product",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Samsung R&D",
+    "category": "Hardware and telecom",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "SAP",
+    "category": "Product",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Siemens",
+    "category": "Hardware and telecom",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Sonata Software",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Sopra Steria",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Target",
+    "category": "Global tech centre",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Tata Elxsi",
+    "category": "Engineering services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Tesco",
+    "category": "Global tech centre",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Texas Instruments",
+    "category": "Hardware and telecom",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Tiger Analytics",
+    "category": "Consulting and analytics",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "UBS",
+    "category": "Banking and fintech",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "UST",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Virtusa",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Visa",
+    "category": "Banking and fintech",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Wells Fargo",
+    "category": "Banking and fintech",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Xoriant",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "Zensar",
+    "category": "IT services",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "ZS",
+    "category": "Consulting and analytics",
+    "priority": "Medium",
+    "reason": "No live public Greenhouse/Lever/Ashby/SmartRecruiters board confirmed"
+  },
+  {
+    "company": "TCS",
+    "category": "IT services",
+    "priority": "High",
+    "reason": "Rejected false-positive ATS match (greenhouse/tcs)"
+  },
+  {
+    "company": "Upstox",
+    "category": "Banking and fintech",
+    "priority": "Medium",
+    "reason": "Rejected false-positive ATS match (smartrecruiters/upstox)"
+  }
+]

@@ -1,0 +1,86 @@
+{
+  "drive:new:33b07be9c0a2b555": {
+    "category": "new_drive",
+    "title": "[Official] Wipro - Wipro Early Careers",
+    "sent_at": "2026-12-27T09:59:14+00:00",
+    "dry_run": true
+  },
+  "drive:new:548e5c82c2e08fe9": {
+    "category": "new_drive",
+    "title": "[Expected] TCS - TCS Fresher Hiring 2027",
+    "sent_at": "2026-12-27T09:59:14+00:00",
+    "dry_run": true
+  },
+  "drive:new:ad4c912e2c1f1975": {
+    "category": "new_drive",
+    "title": "[Expected] TCS - Fresher Hiring FY27",
+    "sent_at": "2026-12-27T09:59:14+00:00",
+    "dry_run": true
+  },
+  "drive:new:4cebd7c3b930f73c": {
+    "category": "new_drive",
+    "title": "[Expected] TCS - TCS Fresher Hiring 2026: NQT July Cycle, Ignite Programme",
+    "sent_at": "2026-12-27T09:59:14+00:00",
+    "dry_run": true
+  },
+  "drive:new:16158baece19c598": {
+    "category": "new_drive",
+    "title": "[Expected] Infosys - Infosys Graduate Hiring 2026",
+    "sent_at": "2026-12-27T09:59:14+00:00",
+    "dry_run": true
+  },
+  "summary:2026-12-27": {
+    "category": "daily_summary",
+    "title": "Daily Job & Drive Summary (2026-12-27)",
+    "sent_at": "2026-12-27T09:59:28+00:00",
+    "dry_run": true
+  },
+  "job:2b847dc1e2bde04a": {
+    "category": "new_job",
+    "title": "Zscaler - Production Engineer (SRE/Dev - Python)",
+    "sent_at": "2026-12-27T10:00:06+00:00",
+    "dry_run": true
+  },
+  "job:b10279b9a7606a80": {
+    "category": "new_job",
+    "title": "HackerRank - DevOps Engineer II",
+    "sent_at": "2026-12-27T10:00:06+00:00",
+    "dry_run": true
+  },
+  "job:238555904ab89b99": {
+    "category": "new_job",
+    "title": "HackerRank - Software Development Engineer in Test II",
+    "sent_at": "2026-12-27T10:00:06+00:00",
+    "dry_run": true
+  },
+  "job:6a7eae2812e62240": {
+    "category": "new_job",
+    "title": "Zeta - Site Reliability Engineer II",
+    "sent_at": "2026-12-27T10:00:06+00:00",
+    "dry_run": true
+  },
+  "job:b31ddee5ff18eccf": {
+    "category": "new_job",
+    "title": "Zeta - Site Reliability Engineer- II",
+    "sent_at": "2026-12-27T10:00:06+00:00",
+    "dry_run": true
+  },
+  "job:711e71e8584919be": {
+    "category": "new_job",
+    "title": "Zeta - Site Reliability Engineer- II",
+    "sent_at": "2026-12-27T10:00:06+00:00",
+    "dry_run": true
+  },
+  "job:0cedd49bdf2d8c63": {
+    "category": "new_job",
+    "title": "Meesho - Software Development Engineer III Data",
+    "sent_at": "2026-12-27T10:00:06+00:00",
+    "dry_run": true
+  },
+  "job:5d6be7372f5847ea": {
+    "category": "new_job",
+    "title": "Meesho - Software Development Engineer III DevOps",
+    "sent_at": "2026-12-27T10:00:06+00:00",
+    "dry_run": true
+  }
+}
