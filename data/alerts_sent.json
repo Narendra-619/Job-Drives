@@ -148,5 +148,11 @@
     "title": "Daily Job & Drive Summary (2026-12-28)",
     "sent_at": "2026-12-28T04:51:32+00:00",
     "dry_run": true
+  },
+  "summary:2026-12-29": {
+    "category": "daily_summary",
+    "title": "Daily Job & Drive Summary (2026-12-29)",
+    "sent_at": "2026-12-29T01:30:24+00:00",
+    "dry_run": true
   }
 }
