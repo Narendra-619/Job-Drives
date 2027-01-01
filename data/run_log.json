@@ -429,5 +429,27 @@
       "Google News RSS for Cognizant returned HTTP 429",
       "Gemini API key not configured; skipping LLM parsing."
     ]
+  },
+  {
+    "ran_at": "2027-01-01T23:16:03+00:00",
+    "mode": "all",
+    "companies": [
+      "TCS",
+      "Infosys",
+      "Wipro",
+      "Cognizant",
+      "Accenture"
+    ],
+    "raw_news": 41,
+    "filtered_news": 26,
+    "llm_calls_used": 0,
+    "new_drives": 0,
+    "changed_drives": 0,
+    "new_jobs": 0,
+    "errors": [
+      "Official page https://www.tcs.com/careers/india/entry-level returned HTTP 403",
+      "Official page https://www.infosys.com/careers/graduates.html returned HTTP 403",
+      "Gemini API key not configured; skipping LLM parsing."
+    ]
   }
 ]
