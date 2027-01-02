@@ -172,5 +172,11 @@
     "title": "Daily Job & Drive Summary (2027-01-01)",
     "sent_at": "2027-01-01T05:26:54+00:00",
     "dry_run": true
+  },
+  "summary:2027-01-02": {
+    "category": "daily_summary",
+    "title": "Daily Job & Drive Summary (2027-01-02)",
+    "sent_at": "2027-01-02T04:54:13+00:00",
+    "dry_run": true
   }
 }
